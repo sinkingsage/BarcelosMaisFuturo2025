@@ -1,0 +1,156 @@
+.bg-orange {
+  background-color:#ea6409;
+}
+
+:root {
+  --navbar-height: 250px;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    min-height: 100px;
+    z-index: 2;
+    box-shadow: 0 0px 25px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    transition: background-color 2s ease;
+    border: 1px solid rgba(190, 190, 190, 0.2);
+
+}
+
+.navbar.transparent-nav {
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(20px);
+}
+
+.safe-area {
+  max-width: 80rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  transition: all 0.3s ease;
+}
+
+.social-icon i {
+  font-size: 35px;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+a {
+  position: relative;
+  display: inline-block;
+}
+
+.image-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.bg-back,
+.bg-front {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bg-back {
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.bg-front {
+  z-index: 1;
+  pointer-events: none;
+  mask-image: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+  mask-repeat: no-repeat;
+  mask-size: 20% 100%;
+  mask-position: 0 0;
+
+  opacity: 0.15;
+}
+
+@font-face {
+    font-family: 'BROmny';
+    src: url('../font/BROmny-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+  font-family: 'BROmny';
+  src: url('../font/BROmny-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'BROmny';
+  src: url('../font/BROmny-SemiBold.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+.text-box {
+  background-color: rgba(255, 255, 255, 0.75);
+  padding: 3rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  margin: 10rem auto;
+  font-family: 'BROmny', sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 80rem;
+  letter-spacing: 0.05em;
+}
+
+.light {font-weight: 300;}
+.regular {font-weight: 400;}
+.semibold {font-weight: 500;}
+.highlight {color:#ea6409;}
+
+.banner-box {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.75);
+  border-radius: 0.5rem;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  margin: 10rem auto;
+  width: 100%;
+  height: auto;
+  margin-top: var(--navbar-height);
+}
+
+.banner-background {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.banner-foreground {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 2rem);
+  max-width: 80rem;
+  height: auto;
+}

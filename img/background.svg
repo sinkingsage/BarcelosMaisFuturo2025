@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2461.74 2481.8">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Gradiente_sem_nome_280-2);
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        opacity: .56;
+      }
+
+      .cls-2 {
+        fill: url(#Gradiente_sem_nome_280);
+      }
+
+      .cls-4 {
+        opacity: .41;
+      }
+
+      .cls-3 {
+        fill: url(#Gradiente_sem_nome_280-3);
+      }
+    </style>
+    <linearGradient id="Gradiente_sem_nome_280" data-name="Gradiente sem nome 280" x1="-3632.68" y1="-739.83" x2="-659.17" y2="-739.83" gradientTransform="translate(2973.57 2535.7) rotate(74.19)" gradientUnits="userSpaceOnUse">
+      <stop offset=".13" stop-color="#d36e1c" stop-opacity="0"/>
+      <stop offset=".19" stop-color="#d36e1c" stop-opacity=".03"/>
+      <stop offset=".27" stop-color="#d46f1c" stop-opacity=".1"/>
+      <stop offset=".36" stop-color="#d6721e" stop-opacity=".22"/>
+      <stop offset=".46" stop-color="#d9751f" stop-opacity=".4"/>
+      <stop offset=".57" stop-color="#dc7a21" stop-opacity=".62"/>
+      <stop offset=".68" stop-color="#e07f24" stop-opacity=".88"/>
+      <stop offset=".71" stop-color="#e28125" stop-opacity=".97"/>
+    </linearGradient>
+    <linearGradient id="Gradiente_sem_nome_280-2" data-name="Gradiente sem nome 280" x1="-3371.05" y1="-444.47" x2="-397.54" y2="-444.47" xlink:href="#Gradiente_sem_nome_280"/>
+    <linearGradient id="Gradiente_sem_nome_280-3" data-name="Gradiente sem nome 280" x1="-3141.86" y1="-36.25" x2="-168.35" y2="-36.25" xlink:href="#Gradiente_sem_nome_280"/>
+  </defs>
+  <g class="cls-4">
+    <polygon class="cls-2" points="915.1 -302.86 4322.49 1468.56 4568.71 -1691.63 1648.44 -581.61 915.1 -302.86"/>
+    <polygon class="cls-1" points="702.21 29.35 4109.61 1800.78 4355.83 -1359.42 4076.31 -844.03 702.21 29.35"/>
+    <polygon class="cls-3" points="371.89 361.11 3779.28 2132.53 4025.51 -1027.66 3745.99 -512.28 371.89 361.11"/>
+  </g>
+</svg>
